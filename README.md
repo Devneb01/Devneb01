@@ -1,30 +1,3 @@
-<div align="center">
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Software+Engineering+Student+at+CESI;Looking+for+a+3-year+alternance;Built+Katalog+at+Kalisio)
-
-Software engineering student at CESI Montpellier (Bac+5, 2024–2029), looking for a 3-year 
-apprenticeship starting October 2026. Recently built **Katalog** (shared GIS layer catalog) 
-at **Kalisio** — Node.js, FeathersJS, real-time API, deployed to production.
-
-# 🚀 Currently working on Next.js project: **[Verify Docs](https://github.com/Devneb01/verify-doc)**
-
-
-[![Gmail](https://img.shields.io/badge/-chahbouniali37@gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:chahbouniali37@gmail.com)
-
-![GitHub stats](https://github-readme-stat-nine-amber.vercel.app/api?username=Devneb01&show_icons=true&count_private=true&theme=tokyonight)
-
-### 🚀 Open Source Contributions
-**[Kalisio / Service Ekosystem](https://github.com/kalisio/service-ekosystem)**
-
-**[Kalisio / Vitepress Theme Kalisio](https://github.com/kalisio/vitepress-theme-kalisio)**
-
-**[Kalisio / Service katalog ](https://github.com/kalisio/service-ekosystem/tree/master/packages/service-katalog)**
-
-**[Kalisio / other ](https://github.com/kalisio/)**
-
-
-
----
 
 ### 📊 GitHub Activity
 ![Ali's GitHub stats](https://github-readme-stats.vercel.app/api?username=Devneb01&show_icons=true&theme=radical)
